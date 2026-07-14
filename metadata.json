@@ -1,0 +1,6 @@
+{
+  "name": "Boltshift KPI Dashboard",
+  "description": "An interactive sales and KPI dashboard built for Boltshift, featuring performance overview charts, growth indexes, and real-time employee bonus tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
